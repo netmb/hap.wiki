@@ -14,7 +14,7 @@ Beim kurzen Drücken des Tasters soll die Lampe an bzw. aus gehen. Wird der Tast
 
 ## Lösung ##
 
-> ![http://hap.googlecode.com/svn/wiki/images/ASTaster.png](http://hap.googlecode.com/svn/wiki/images/ASTaster.png)
+> ![https://github.com/netmb/hap/wiki/images/ASTaster.png](https://github.com/netmb/hap/wiki/images/ASTaster.png)
 
 #### Der "Taster Flur" ist als Logischer-Eingang mit folgenden Eigenschaften konfiguriert: ####
 

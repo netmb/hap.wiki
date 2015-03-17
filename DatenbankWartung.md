@@ -7,4 +7,4 @@ Der folgende Screenshot zeigt wie das Script im Scheduler verwendet werden kann.
 
 Das Script kann natürlich auch von der Kommando-Zeile verwendet werden.
 
-![http://hap.googlecode.com/svn/wiki/images/Hap-dbcleanup.png](http://hap.googlecode.com/svn/wiki/images/Hap-dbcleanup.png)
+![https://github.com/netmb/hap/wiki/images/Hap-dbcleanup.png](https://github.com/netmb/hap/wiki/images/Hap-dbcleanup.png)

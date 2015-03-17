@@ -10,7 +10,7 @@ Beim kurzen Drücken auf die Ab-Taste soll der Rollladen vollständen herab fahr
 
 ## Lösung ##
 
-![http://hap.googlecode.com/svn/wiki/images/ASRolllo.png](http://hap.googlecode.com/svn/wiki/images/ASRolllo.png)
+![https://github.com/netmb/hap/wiki/images/ASRolllo.png](https://github.com/netmb/hap/wiki/images/ASRolllo.png)
 
 #### Die jeweiligen Taster sind als Logische-Eingänge mit folgenden Eigenschaften konfiguriert: ####
 
@@ -21,4 +21,4 @@ Beim kurzen Drücken auf die Ab-Taste soll der Rollladen vollständen herab fahr
 
 #### Der Rollladen Ausgang ist als Abstraktes Modul "Shutter" konfiguriert. Die beiden zum "Shutter" assoziierten "Devices" sind normale "Switche": ####
 
-![http://hap.googlecode.com/svn/wiki/images/Rollladen.png](http://hap.googlecode.com/svn/wiki/images/Rollladen.png)
+![https://github.com/netmb/hap/wiki/images/Rollladen.png](https://github.com/netmb/hap/wiki/images/Rollladen.png)

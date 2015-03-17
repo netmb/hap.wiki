@@ -10,4 +10,4 @@ Solange das Fenster geschlossen ist, darf die Dunstabzugshaube nicht eingeschalt
 
 ## Lösung ##
 
-![http://hap.googlecode.com/svn/wiki/images/AS-Dunstabzug.png](http://hap.googlecode.com/svn/wiki/images/AS-Dunstabzug.png)
+![https://github.com/netmb/hap/wiki/images/AS-Dunstabzug.png](https://github.com/netmb/hap/wiki/images/AS-Dunstabzug.png)

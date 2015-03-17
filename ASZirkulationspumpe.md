@@ -22,7 +22,7 @@ Der Temperatursensor wird mit zwei Triggern versehen:
 
 Achtung: Die Statusmeldungen müssen als Ziel die CU enthalten, auf der auch die Autonome-Steuerung läuft (Notify-Feld).
 
-![http://hap.googlecode.com/svn/wiki/images/Digitaler-Eingang-DS18S20-Trigger.png](http://hap.googlecode.com/svn/wiki/images/Digitaler-Eingang-DS18S20-Trigger.png)
+![https://github.com/netmb/hap/wiki/images/Digitaler-Eingang-DS18S20-Trigger.png](https://github.com/netmb/hap/wiki/images/Digitaler-Eingang-DS18S20-Trigger.png)
 
 ## Autonome Steuerung ##
 
@@ -48,7 +48,7 @@ Achtung: Die Statusmeldungen müssen als Ziel die CU enthalten, auf der auch die
 
 Die Sequenz der AS sieht dann so aus:
 
-![http://hap.googlecode.com/svn/wiki/images/AS-Zirkulation.png](http://hap.googlecode.com/svn/wiki/images/AS-Zirkulation.png)
+![https://github.com/netmb/hap/wiki/images/AS-Zirkulation.png](https://github.com/netmb/hap/wiki/images/AS-Zirkulation.png)
 
 Auf der linken Seiten finden sich die jeweiligen Timer (7x Timer-wöchentlich (je ein Wochentag) und 1x Timer täglich (Mo.-Fr.)). Als Startzeit wird dann z.B. für Montag 12:00 Uhr gewählt und ein Intervall von 10 Stunden.
 
@@ -66,4 +66,4 @@ Um dies zu verhindern wird der Ausschalttrigger einfach auf den priorisierten Ei
 
 Das korrekte Regelverhalten lässt sich dann schön anhand eines Diagramms nachvollziehen:
 
-![http://hap.googlecode.com/svn/wiki/images/Zirkulation-Diagramm.png](http://hap.googlecode.com/svn/wiki/images/Zirkulation-Diagramm.png)
+![https://github.com/netmb/hap/wiki/images/Zirkulation-Diagramm.png](https://github.com/netmb/hap/wiki/images/Zirkulation-Diagramm.png)

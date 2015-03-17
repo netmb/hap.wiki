@@ -10,7 +10,7 @@ Beim Öffnen der Tür soll umgehend die Lampe in diesem Raum angehen. Beim Schli
 
 ## Lösung ##
 
-![http://hap.googlecode.com/svn/wiki/images/ASReadKontakt.png](http://hap.googlecode.com/svn/wiki/images/ASReadKontakt.png)
+![https://github.com/netmb/hap/wiki/images/ASReadKontakt.png](https://github.com/netmb/hap/wiki/images/ASReadKontakt.png)
 
 #### Der Reed-Kontakt ist als Logischer-Eingang mit folgenden Eigenschaften konfiguriert: ####
 

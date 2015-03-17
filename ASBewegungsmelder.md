@@ -11,11 +11,11 @@ Beim Signal des Bewegungsmelders soll die Lampe sofort angehen. Wird keine Beweg
 ## Lösung ##
 #### Bewegungsmelder mit Schließerkontakt: ####
 
-http://hap.googlecode.com/svn/wiki/images/AC-Bewegungsmelder_NO.JPG
+https://github.com/netmb/hap/wiki/images/AC-Bewegungsmelder_NO.JPG
 
 #### Bewegungsmelder mit Öffnerkontakt: ####
 
-http://hap.googlecode.com/svn/wiki/images/AC-Bewegungsmelder.JPG
+https://github.com/netmb/hap/wiki/images/AC-Bewegungsmelder.JPG
 
 #### Der Bewegungsmelder ist als Logischer-Eingang mit folgenden Eigenschaften konfiguriert: ####
 

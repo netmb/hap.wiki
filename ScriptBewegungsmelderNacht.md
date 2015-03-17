@@ -68,5 +68,5 @@ Das Licht wird bei Bewegung für 120 Sek. eingeschaltet, wenn gleichzeitig der S
 Dies Funktioniert weil der Status des Switch-Device sich über die Konfiguration als Input in der AS-Sequenz einfach abfragen lässt.
 Das Status-Output-Device sorgt dafür dass im Logfile nicht jede einzelne Bewegung abgespeichert wird, sondern nur in einem Intervall von mindestens 120 Sek. Das Input-Device des Bewegungsmelders wird deshalb so konfiguriert das keine Statusmeldung gesendet wird.
 
-![http://hap.googlecode.com/svn/wiki/images/Bewegungsmelder.jpg](http://hap.googlecode.com/svn/wiki/images/Bewegungsmelder.jpg)
+![https://github.com/netmb/hap/wiki/images/Bewegungsmelder.jpg](https://github.com/netmb/hap/wiki/images/Bewegungsmelder.jpg)
 Über diese Vorgehensweise lassen sich alle erdenklichen Ergebnisse eines Server-Skripts mit der Autonomen-Steuerung verarbeiten.

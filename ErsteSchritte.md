@@ -186,10 +186,10 @@ Wie bereits beschrieben ist die UID=00 00 00 für die CCU. Die CCU ist virtuell 
 HAPConfig benötigt zum programmieren ebenfalls noch die unveränderte Firmware von der Homepage als zip. Diese muss man zuvor noch mit Tools – File Upload einbinden.
 
 # CCU Beispiel #
-![http://hap.googlecode.com/svn/wiki/images/Beispiel-CCU.png](http://hap.googlecode.com/svn/wiki/images/Beispiel-CCU.png)
+![https://github.com/netmb/hap/wiki/images/Beispiel-CCU.png](https://github.com/netmb/hap/wiki/images/Beispiel-CCU.png)
 
 # CU-EG Beispiel #
-![http://hap.googlecode.com/svn/wiki/images/Beispiel-CU-EG.png](http://hap.googlecode.com/svn/wiki/images/Beispiel-CU-EG.png)
+![https://github.com/netmb/hap/wiki/images/Beispiel-CU-EG.png](https://github.com/netmb/hap/wiki/images/Beispiel-CU-EG.png)
 
 # CU-OG Beispiel #
-![http://hap.googlecode.com/svn/wiki/images/Beispiel-OG.png](http://hap.googlecode.com/svn/wiki/images/Beispiel-OG.png)
+![https://github.com/netmb/hap/wiki/images/Beispiel-OG.png](https://github.com/netmb/hap/wiki/images/Beispiel-OG.png)

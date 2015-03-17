@@ -9,5 +9,5 @@ So macht es wenig Sinn, alle 10sec die Temperatur abzufragen; der Status einer L
 
 Zum besseren Verständnis sollten unbendingt folgende Screenshots/Videos angeschaut werden.
 
-![http://hap.googlecode.com/svn/wiki/images/gui-iphone2.jpg](http://hap.googlecode.com/svn/wiki/images/gui-iphone2.jpg)
-![http://hap.googlecode.com/svn/wiki/images/gui-flur.jpg](http://hap.googlecode.com/svn/wiki/images/gui-flur.jpg)
+![https://github.com/netmb/hap/wiki/images/gui-iphone2.jpg](https://github.com/netmb/hap/wiki/images/gui-iphone2.jpg)
+![https://github.com/netmb/hap/wiki/images/gui-flur.jpg](https://github.com/netmb/hap/wiki/images/gui-flur.jpg)

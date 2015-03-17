@@ -14,5 +14,5 @@ S   Schaltausgang
 LX  Helligkeitssensor 
 ```
 
-![http://hap.googlecode.com/svn/wiki/images/Jung_BW.jpg](http://hap.googlecode.com/svn/wiki/images/Jung_BW.jpg)
-![http://hap.googlecode.com/svn/wiki/images/Platine.jpg](http://hap.googlecode.com/svn/wiki/images/Platine.jpg)
+![https://github.com/netmb/hap/wiki/images/Jung_BW.jpg](https://github.com/netmb/hap/wiki/images/Jung_BW.jpg)
+![https://github.com/netmb/hap/wiki/images/Platine.jpg](https://github.com/netmb/hap/wiki/images/Platine.jpg)

@@ -18,13 +18,13 @@ Im Badezimmer wurde ein Homematic-Funk-Bewegungsmelder installiert. Im Gäste-WC
 
 Auf einer CU, welche über eine Relais-Stufe die Zirkulationspumpe steuert wurde folgende Autonome-Steuerung konfiguriert:
 
-![http://hap.googlecode.com/svn/wiki/images/AS-Zirkulation2.png](http://hap.googlecode.com/svn/wiki/images/AS-Zirkulation2.png)
+![https://github.com/netmb/hap/wiki/images/AS-Zirkulation2.png](https://github.com/netmb/hap/wiki/images/AS-Zirkulation2.png)
 
 Der Bewegungsmelder senden einen Status 132 bei Detektion. Der Reed-Kontakt einen Status 0, wenn die Tür geschlossen wird.
 
 Der digitale Eingang mit Dallas-Temperatursensor ist wie folgt konfiguriert:
 
-![http://hap.googlecode.com/svn/wiki/images/Sensor-Zirkulation.png](http://hap.googlecode.com/svn/wiki/images/Sensor-Zirkulation.png)
+![https://github.com/netmb/hap/wiki/images/Sensor-Zirkulation.png](https://github.com/netmb/hap/wiki/images/Sensor-Zirkulation.png)
 
 Bei Unterschreitung von XX Grad wird der Triggerstatus 64 abgesetzt, bei Überschreitung der Triggerstatus 193. Durch die Bitweise-Und-Verknüpfung wird das Flip-Flop "eingeschaltet", wenn der Triggerwert 64 (Unterschreitung) und eine Bewegung oder ein Tür-schliessen detektiert wurden.
 

@@ -6,15 +6,15 @@
   * Anpassungsfähig je nach Umgebung (Mobile, Tablet, Desktop)
   * Integration on Webinhalten/Videostreams
 
-![http://hap.googlecode.com/svn/wiki/images/GUIII.png](http://hap.googlecode.com/svn/wiki/images/GUIII.png)
+![https://github.com/netmb/hap/wiki/images/GUIII.png](https://github.com/netmb/hap/wiki/images/GUIII.png)
 
 **Controller Units**
   * Konfiguration/Programmierung der Hardware via HAPConfig
   * CU Funktionen autonom (auch ohne server)
   * Ansteuerung/Auswertung von Aktuatoren
 
-![http://hap.googlecode.com/svn/wiki/images/CUa.jpg](http://hap.googlecode.com/svn/wiki/images/CUa.jpg)
-![http://hap.googlecode.com/svn/wiki/images/Cub.jpg](http://hap.googlecode.com/svn/wiki/images/Cub.jpg)
+![https://github.com/netmb/hap/wiki/images/CUa.jpg](https://github.com/netmb/hap/wiki/images/CUa.jpg)
+![https://github.com/netmb/hap/wiki/images/Cub.jpg](https://github.com/netmb/hap/wiki/images/Cub.jpg)
 
 **Hardware**
   * Controller Units (Autonome Steuerung/Regelung, CAN/UART)
@@ -25,7 +25,7 @@
   * LCD Einheit & Drehknopfeingabe
   * Adapterplatinen für HUT-Schienengehäuse
 
-![http://hap.googlecode.com/svn/wiki/images/HUT-Adapter_II.jpg](http://hap.googlecode.com/svn/wiki/images/HUT-Adapter_II.jpg)
-![http://hap.googlecode.com/svn/wiki/images/Dimmer_II.jpg](http://hap.googlecode.com/svn/wiki/images/Dimmer_II.jpg)
-![http://hap.googlecode.com/svn/wiki/images/Relai_II.jpg](http://hap.googlecode.com/svn/wiki/images/Relai_II.jpg)
-![http://hap.googlecode.com/svn/wiki/images/Jalousie_II.jpg](http://hap.googlecode.com/svn/wiki/images/Jalousie_II.jpg)
+![https://github.com/netmb/hap/wiki/images/HUT-Adapter_II.jpg](https://github.com/netmb/hap/wiki/images/HUT-Adapter_II.jpg)
+![https://github.com/netmb/hap/wiki/images/Dimmer_II.jpg](https://github.com/netmb/hap/wiki/images/Dimmer_II.jpg)
+![https://github.com/netmb/hap/wiki/images/Relai_II.jpg](https://github.com/netmb/hap/wiki/images/Relai_II.jpg)
+![https://github.com/netmb/hap/wiki/images/Jalousie_II.jpg](https://github.com/netmb/hap/wiki/images/Jalousie_II.jpg)

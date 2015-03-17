@@ -4,7 +4,7 @@ Der HAP- Scheduler ermöglicht das Setzen oder Abfragen von einzelnen Datenwerte
 
 Hier ein Bespiele, bei dem jeweils alle 15Minuten die 3 Werte abfragt werden.
 
-![http://hap.googlecode.com/svn/wiki/images/Scheduler.png](http://hap.googlecode.com/svn/wiki/images/Scheduler.png)
+![https://github.com/netmb/hap/wiki/images/Scheduler.png](https://github.com/netmb/hap/wiki/images/Scheduler.png)
 
 
 '''Cron'''        : Eingabe wie bei jedem Cron-Job [Wiki CronJob](http://de.wikipedia.org/wiki/Cronjob)

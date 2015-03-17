@@ -6,6 +6,6 @@ Die Maße der LCD Einheit wurde so gewählt, dass eine Monatge in/auf einer Unte
 
 Die Stromversorgung erfolgt über den CAN-Bus.
 
-![http://hap.googlecode.com/svn/wiki/images/lcd_front.png](http://hap.googlecode.com/svn/wiki/images/lcd_front.png)
-![http://hap.googlecode.com/svn/wiki/images/lcd_side.png](http://hap.googlecode.com/svn/wiki/images/lcd_side.png)
-![http://hap.googlecode.com/svn/wiki/images/lcd-brd.png](http://hap.googlecode.com/svn/wiki/images/lcd-brd.png)
+![https://github.com/netmb/hap/wiki/images/lcd_front.png](https://github.com/netmb/hap/wiki/images/lcd_front.png)
+![https://github.com/netmb/hap/wiki/images/lcd_side.png](https://github.com/netmb/hap/wiki/images/lcd_side.png)
+![https://github.com/netmb/hap/wiki/images/lcd-brd.png](https://github.com/netmb/hap/wiki/images/lcd-brd.png)

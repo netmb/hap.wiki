@@ -10,4 +10,4 @@ Bei einem Tastendruck soll der Heizstrahler eingeschaltet werden und max. 15 Min
 
 ## Lösung ##
 
-![http://hap.googlecode.com/svn/wiki/images/AS-Heizstrahler.png](http://hap.googlecode.com/svn/wiki/images/AS-Heizstrahler.png)
+![https://github.com/netmb/hap/wiki/images/AS-Heizstrahler.png](https://github.com/netmb/hap/wiki/images/AS-Heizstrahler.png)
