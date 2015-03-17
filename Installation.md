@@ -3,7 +3,7 @@
 Nach der Installation von Ubuntu-Server 11.10 oder 12.04 (Debian sollte ebenfalls problemlos funktionieren), führt man folgende Kommandos auf der Konsole aus:
 
 ```
-wget http://hap.googlecode.com/files/setup.sh
+wget https://raw.githubusercontent.com/netmb/hap/master/etc/setup.sh
 chmod 755 setup.sh
 ./setup.sh
 ```
