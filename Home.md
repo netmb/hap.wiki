@@ -7,11 +7,3 @@ Take a look at the [Wiki-Sites](http://code.google.com/p/hap/wiki/Einstieg?tm=6)
 If you need support, check out: [hap-users group](https://groups.google.com/d/forum/hap-users)
 
 This thread is also a good source: http://www.mikrocontroller.net/topic/148340#new
-
-
-
-
-
-
-
-[![](https://www.paypalobjects.com/en_US/DE/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LNK3C5KYF4RGJ)
