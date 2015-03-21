@@ -11,9 +11,9 @@ chmod 755 setup.sh
 Das Setup-Script führt alle notwendigen Schritte für die Installation von HAP aus. Sollte aus irgendeinem Grund einer der im Setup-Script aufgeführten Schritte fehlschlagen, so kann das Script einfach erneut gestartet werden.
 
 Wenn alles problemlos installiert wurde, sollte man sich nach 5-10min über folgende Seite am HAP-Frontend anmelden können:
-
+```
 http://ihr-server:8090
-
+```
 Zudem sollte man kontrollieren, ob alle HAP-Dienste ordnungsgemäß gestartet sind:
 ```
 ps aux
