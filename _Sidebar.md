@@ -56,7 +56,7 @@
    * [[Infrarot Befehle einer Aktion zuordnen|InfrarotBefehleAktion]]
 
 ##  Sonstiges
-   * [Subversion]
+   * [[Subversion|Subversion]]
    * [[Backup erstellen|Backup]]
    * [[System Scripts|SysScriptRepo]]
 
