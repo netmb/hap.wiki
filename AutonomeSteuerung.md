@@ -1,7 +1,7 @@
 **Beispiele**
 
 
-> [[Taster schaltet Ausgang|ASTaster.md]]
+> [[Taster schaltet Ausgang|ASTaster]]
 
 > [Auf-/Ab-Taster steuert Rollladen](ASAufAbRollo.md)
 
