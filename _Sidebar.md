@@ -1,6 +1,6 @@
 # HAP-Wiki
-  ## HAP Grundlagen
 
+  ## HAP Grundlagen
    * [[HAP, was steckt dahinter|Basics]]
    * [[Technische Dokumentation|TecDoc]]
    * [[Schematische Darstellung|Schema]]
