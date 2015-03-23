@@ -1,9 +1,9 @@
 # HAP-Wiki
 
 ## HAP Grundlagen
-   * [[HAP, was steckt dahinter|Basics]]
-   * [[Technische Dokumentation|TecDoc]]
-   * [[Schematische Darstellung|Schema]]
+* [[HAP, was steckt dahinter|Basics]]
+* [[Technische Dokumentation|TecDoc]]
+* [[Schematische Darstellung|Schema]]
    * [[Erklärung Upstream-Module / Upstream-Interface|ErklaerungUpstreamModule]]
    * [[Funktionsweise des Bootloaders|FunktionsweiseBootloader]]
    * [[Erklärung CU, Server-CU und CCU|ErklaerungCUServerCUCCU]]
