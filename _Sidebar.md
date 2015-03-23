@@ -8,7 +8,7 @@
    * [[Erklärung CU, Server-CU und CCU|ErklaerungCUServerCUCCU]]
   ## Installation
    * [[Installation HAP auf dem Server|Installation]]
-   * [[Erste Schritte (Server & CU)|ErsteSchritte ] 
+   * [[Erste Schritte (Server & CU)|ErsteSchritte]] 
    * [[Erstmalige Inbetriebnahme einer neuen Control-Unit|ErstmaligeInbetriebnahmeCU]]
   ## Hardware
    * [[Download HW Layouts & Bauteillisten|HWLinks]]
