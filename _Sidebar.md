@@ -8,12 +8,12 @@
    * [[Funktionsweise des Bootloaders|FunktionsweiseBootloader]]
    * [[Erklärung CU, Server-CU und CCU|ErklaerungCUServerCUCCU]]
 
-  ## Installation
+## Installation
    * [[Installation HAP auf dem Server|Installation]]
    * [[Erste Schritte (Server & CU)|ErsteSchritte]] 
    * [[Erstmalige Inbetriebnahme einer neuen Control-Unit|ErstmaligeInbetriebnahmeCU]]
 
-  ## Hardware
+## Hardware
    * [[Download HW Layouts & Bauteillisten|HWLinks]]
    * [[Jalousieaktor|Jalousieaktor]]
    * [[Control Unit|ControlUnit]]
@@ -25,17 +25,17 @@
    * [[Belegung Cat5 (Vorschlag)|CAT5Belegung]]
    * [[Systembewegungsmelder von Jung mit HAP einsetzen|SystembewegungsmelderJung]] 
 
-  ## Software
+## Software
    * [[Config-GUI|ConfigGUI]]
    * [[Web-GUI|WebGUI]]
    * [[Backend|Backend]]
    * [[Console|Console]]
    * [[Verzeichnisstruktur|Verzeichnisstruktur]]
 
-  ## Konfiguration CU-Unit
+## Konfiguration CU-Unit
    * [[Fuses und Lockbits|FusesLockbits]]
 
-  ## Konfiguration HAPConfig
+## Konfiguration HAPConfig
    * [[Autonome Steuerung für Aktoren (Dimmer, Jalousie, Reed, ...|AutonomeSteuerung]]
    * [[Scheduler|HAPScheduler]]
    * [[Makros|Scripting]]
@@ -46,20 +46,20 @@
    * [[Umrechungsformel Dallas DS18S20|UmrechnungsformelDallas]]
    * [[HTML & Stream-integration|GUIContainer]]
 
-  ## Konfiguration Homematic Interface
+## Konfiguration Homematic Interface
    * [[Homematic-Einbindung|Homematic]]
    * [[Homematic Konfig Befehle|HomematicKonfigBefehle]]
 
-  ## Konfiguration LCD-Modul
+## Konfiguration LCD-Modul
    * [[Konfiguration LCD-Display mit Drehgeber|KonfigurationLCDDrehgeber]]
    * [[Infrarot Fernbedienung anlernen|InfrarotFernbedienungAnlernen]]
    * [[Infrarot Befehle einer Aktion zuordnen|InfrarotBefehleAktion]]
 
-  ##  Sonstiges
+##  Sonstiges
    * [Subversion]
    * [[Backup erstellen|Backup]]
    * [[System Scripts|SysScriptRepo]]
 
-  ##  Raspberry Integration
+##  Raspberry Integration
    * [[Dallas DS18S20|DS1820]]
    * [[Raspberry PI CAM|WebcamPI]]
