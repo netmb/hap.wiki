@@ -1,6 +1,6 @@
  * *HAP-Wiki*
   * HAP Grundlagen
-   * [Basics HAP, was steckt dahinter]
+   * [[Basics HAP, was steckt dahinter|Basics]]
    * [TecDoc Technische Dokumentation]
    * [Schema Schematische Darstellung]
    * [ErklaerungUpstreamModule Erklärung Upstream-Module / Upstream-Interface]
