@@ -3,7 +3,7 @@
 
 > [[Taster schaltet Ausgang|ASTaster]]
 
-> [Auf-/Ab-Taster steuert Rollladen](ASAufAbRollo.md)
+> [Auf-/Ab-Taster steuert Rollladen](ASAufAbRollo)
 
 > [Reedkontakt schaltet Ausgang](ASReedkontakt.md)
 
