@@ -4,26 +4,26 @@
   * Einfache GUI-Konfiguration in HAPConfig
   * Plattformunabhängig
   * Anpassungsfähig je nach Umgebung (Mobile, Tablet, Desktop)
-  * Integration on Webinhalten/Videostreams
+  * Integration von Webinhalten/Videostreams möglich
 
 ![https://github.com/netmb/hap/wiki/images/GUIII.png](https://github.com/netmb/hap/wiki/images/GUIII.png)
 
 **Controller Units**
-  * Konfiguration/Programmierung der Hardware via HAPConfig
-  * CU Funktionen autonom (auch ohne server)
-  * Ansteuerung/Auswertung von Aktuatoren
+  * Konfiguration/Programmierung der Hardware (CU-units) via HAPConfig
+  * CU Funktionen autonom (auch ohne Server)
+  * Ansteuerung/Auswertung von Aktuatoren direkt durch lokale CU-Units im Can-Bus
 
 ![https://github.com/netmb/hap/wiki/images/CUa.jpg](https://github.com/netmb/hap/wiki/images/CUa.jpg)
 ![https://github.com/netmb/hap/wiki/images/Cub.jpg](https://github.com/netmb/hap/wiki/images/Cub.jpg)
 
 **Hardware**
   * Controller Units (Autonome Steuerung/Regelung, CAN/UART)
-  * Relaiplatine
-  * Jalousieaktor
-  * Dimmer (cut-on/off)
-  * ZCD
-  * LCD Einheit & Drehknopfeingabe
-  * Adapterplatinen für HUT-Schienengehäuse
+  * Relaiplatine (Licht, Pumpen, ....)
+  * Jalousieaktor (Getrennte ansteuerung von beiden Laufrichtungen)
+  * Dimmer (cut-on/off) (Phasen An- oder Abschnittsdimmer)
+  * ZCD (Nulldurchgangserkennung für den Dimmer)
+  * LCD Einheit & Drehknopfeingabe 
+  * Adapterplatinen für HUT-Schienengehäuse (Adapterboard für Hutschiene)
 
 Hier ein paar Beispiele im standard Hutschienengehäuse...
 
