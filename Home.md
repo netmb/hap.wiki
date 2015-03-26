@@ -1,9 +1,7 @@
-Home Automation Project
+Home Automation Project -  Wiki
 
-HA using Atmel-AVR and Web 2.0.
+![https://github.com/netmb/hap/wiki/images/HAP-small-black.png](https://github.com/netmb/hap/wiki/images/HAP-small-black.png)
 
-Take a look at the [Wiki-Sites](https://github.com/netmb/hap/wiki) for more Information or if you want to jump-start, check the Installation-Instruction: [Installation](https://github.com/netmb/hap/wiki/Installation)
+If you need further support, check out: [hap-users group](https://groups.google.com/d/forum/hap-users)
 
-If you need support, check out: [hap-users group](https://groups.google.com/d/forum/hap-users)
-
-This thread is also a good source: http://www.mikrocontroller.net/topic/148340#new
+This older thread is also a good source for basic questions: http://www.mikrocontroller.net/topic/148340#new
