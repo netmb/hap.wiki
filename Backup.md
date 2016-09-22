@@ -15,9 +15,6 @@ Am einfachsten ist daher neben der Datenbank, auch den gesamten Ordner hap zu si
 
 <br>
 <pre><code>sudo cp -rf /opt/hap /media/...<br>
-....
-sudo chown hap:hap -R /opt/hap
-
 </code></pre>
 
 <h2>2. Re-Import eines Backup</h2>
@@ -28,9 +25,10 @@ Alle gesicherten Verzeichnisse sollten dann einzeln zurückkopiert werden, damit
 Bspw. die gespeicherten Bilder <br>
 <pre><code>sudo cp /media/.../images/*.* /opt/hap/var/static/images/<br>
 ....
-sudo chown -R hap:hap /opt/hap <br>
+....
+sudo chown hap:hap -R /opt/hap
 </code></pre>
 
-! Bei den Macros & Scripts gehen manchmal die Ausführungsrechte verloren (chmod u+x ...)
+! Bei den Macros & Scripts gehen manchmal die Ausführungsrechte verloren (chmod a+x ...)
 
 Browser Cache solle noch geleert werden, um alle Neuerungen in Bildern korrekt darzustellen.
