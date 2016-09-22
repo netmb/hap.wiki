@@ -15,6 +15,9 @@ Am einfachsten ist daher neben der Datenbank, auch den gesamten Ordner hap zu si
 
 <br>
 <pre><code>sudo cp -rf /opt/hap /media/...<br>
+....
+sudo chown hap:hap -R /opt/hap
+
 </code></pre>
 
 <h2>2. Re-Import eines Backup</h2>
