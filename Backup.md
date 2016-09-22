@@ -4,13 +4,14 @@
 <br>Die Sicherung der mysql-Datenbank erfolgt mit mysqldumb, wobei hap.sql die Zieldatei ist:<br>
 <pre><code>sudo mysqldump --databases hap -u root -p &gt; hap.sql<br>
 </code></pre>
-Wichtige Daten neben der Datenbank selber verteilen sich noch in den Unterordnern von /opt/hap. Am einfachsten ist daher neben der Datenbank, auch den gesamten Ordner hap zu sichern. 
+Wichtige Daten neben der Datenbank selber verteilen sich noch **in den Unterordnern** von /opt/hap.
 
-* Firmware evtl. manuell modifiziert
+Am einfachsten ist daher neben der Datenbank, auch den gesamten Ordner hap zu sichern. 
+
+* Firmware (evtl. manuell modifiziert)
 * Bilder
 * Macros
 * Scripts
-* ....
 
 <br>
 <pre><code>sudo cp -rf /opt/hap /media/...<br>
