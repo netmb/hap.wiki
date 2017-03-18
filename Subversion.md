@@ -1,3 +1,13 @@
+# Git #
+
+```
+sudo git clone https://github.com/netmb/hap
+```
+
+- Dann Inhalt kopieren nach /opt/hap.
+- Ersetzen der 2 Dateien von /opt/hap/etc/init.d nach /etc/init.d
+- Korrektur der Rechte in /opt/hap & /etc/init.d
+
 # Subversion #
 
 Vorbereitungen:
