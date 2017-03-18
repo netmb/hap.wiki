@@ -22,3 +22,8 @@ Zugriff erfolgt via
 ```
 http://localhost:8123
 ```
+
+# Installation MQTT Server - Mosquitto #
+```
+sudo apt-get install -y mosquitto mosquitto-clients
+```
