@@ -50,6 +50,9 @@
 * [[Homematic-Einbindung|Homematic]]
 * [[Homematic Konfig Befehle|HomematicKonfigBefehle]]
 
+## Konfiguration Home Assitant
+* [[Home Assitant|HAssitant]]
+
 ## Konfiguration LCD-Modul
 * [[Konfiguration LCD-Display mit Drehgeber|KonfigurationLCDDrehgeber]]
 * [[Infrarot Fernbedienung anlernen|InfrarotFernbedienungAnlernen]]
