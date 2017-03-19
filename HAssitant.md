@@ -1,11 +1,16 @@
-Einrichtung von HAP & dem Home Assistant
+###Verknüpfung von HAP & dem Home Assistant / Amazon Echo###
 
-# Vorbereitung #
+Basis ist ein Raspberry 3.
+
+# Vorbereitung PYTHON/JS#
 
 ```
 sudo apt-get install python3-pip
-sudo pip3 install homeassistant
+sudo apt-get install nodejs 
+sudo apt-get install npm 
+sudo ln -s /usr/bin/nodejs /usr/sbin/node 
 ```
+
 Installation MQTT Server - Mosquitto
 ```
 sudo apt-get install -y mosquitto mosquitto-clients
@@ -14,28 +19,27 @@ service mosquitto restart
 ```
 
 # Installation des Home Assistant #
-
 ```
 sudo pip3 install homeassistant
 ```
-Starten der GUI zum erzeugen der Config Datei
+Initiales starten zum erzeugen der Config Datei:
 ```
 hass --open-ui
 ```
-Auf dem Raspberry liegt das Configfile erst nach dem ersten Start von Home Assistant im User-Verzeichniss vor.
-Nach der Konfiguration von Mosquitto kann dann MQTT eingerichtet werden:
+Die Konfigurationsdatei liegt nach dem ersten Start im Home User-Verzeichniss vor.
 
 Zugriff erfolgt via
 ```
-http://localhost:8123
+http://[IP]:8123
 ```
 
-Nach der Konfiguration von Mosquitto kann dann MQTT eingerichtet werden:
+Konfigurationsdatei von Home Assistant, zum einfachen Einstieg
+(Details unter https://home-assistant.io/)
 
-/home/USER/.homeassistant/configuration.yaml
+>> /home/USER/.homeassistant/configuration.yaml
 
+MQTT einfügen
 ```
-# Example configuration.yaml entry
 mqtt:
   broker: 192.168.x.x
   port: 1883
@@ -45,16 +49,44 @@ mqtt:
   password: PASSWORD
   protocol: 3.1 
 ```
-Fehlendes Module noch installieren:
+Licht anlegen
 ```
-sudo cpan install WebSphere::MQTT::Client
+light:
+  - platform: mqtt
+    name: "Küche"  
+    command_topic: „/hap/[DEVICE]/[ID]/set“
+    state_topic: "/hap/[DEVICE]/[ID]/status"
 ```
-Zum Starten:
+Amazon Echo einbinden (danach in App suchen lassen)
 ```
-$ hass --open-ui
+emulated_hue:
+
+  host_ip: 192.168.x.x
+  listen_port: 8300
+  expose_by_default: true
+  exposed_domains:
+    - light
+```
+
+Nach jeder Änderung in der Konfigurationsdatei, HA neu starten.
+
+Sofern alles sauber läuft, einrichten von beiden Scripts im Autostart via init.d
+Einfaches Template: https://raw.githubusercontent.com/fhd/init-script-template/master/template
+```
+sudo joe hass
+sudo chmod 755 /etc/init.d/hass
+sudo update-rc.d hass defaults
+
+Pfad:
+/usr/local/bin/hass --open-ui
 ```
 
 HAP MQTT aufbauen:
 ```
-/opt/hap/bin $ sudo ./hap-mqtt.pl
+sudo joe mqtt
+sudo chmod 755 /etc/init.d/mqtt
+sudo update-rc.d mqtt defaults
+
+Pfad:
+/opt/hap/bin/hap-mqtt-gateway/app.js
 ```
