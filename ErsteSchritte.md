@@ -139,12 +139,12 @@ Das Protokoll ist :
 ```
 > xxx = neue Werte
 ```
-Moduladresse setzen (ab hier Modul)      0 0     0    76   5   xxx  0   0
-CCU-Adresse einrichten			0 0 Modul 76   6   xxx  0   0
-Bridge-Mode (1=on , 0=off)			0 0 Modul 76  10  xxx   0   0
-Startmodus      			                 0 0 Modul 76   4   217  0   0			
-EE_Konfig speichern				0 0 Modul 76   8    0     0   0
-Reset	(full) 						0 0 Modul 76   2    0     0   0
+Moduladresse setzen (ab hier Modul)        0 0  0    76   5   xxx  0   0
+CCU-Adresse einrichten			   0 0 Modul 76   6   xxx  0   0
+Bridge-Mode (1=on , 0=off)		   0 0 Modul 76  10   xxx  0   0
+Startmodus      			   0 0 Modul 76   4   217  0   0			
+EE_Konfig speichern			   0 0 Modul 76   8    0   0   0
+Reset	(full) 				   0 0 Modul 76   2    0   0   0
 ```
 
 Der Startmodus, um die neue Konfiguration zu laden muss 217 sein. Brigdemode müssen die Platinen haben, die Daten durchleiten sollen (z.B. CU-EG) Die CCU-Moduladresse ist für alle CU in meinem Fall 99 siehe Kapitel 4.
@@ -155,14 +155,19 @@ Parallel ist es ebenfalls möglich mit Hilfe der UID & des MagicPaket die Modula
 
 Moduladresse:
 > VLAN SOURCE DESTINATION 76 5 Modul 0 0
+
 Reset:
 > VLAN SOURCE DESTINATION 76 2 0 0 0
+
 CCU def.:
 > VLAN SOURCE DESTINATION 76 6 CCU 0 0
+
 EE\_save:
 > VLAN SOURCE DESTINATION 76 8 0 0 0
+
 EE\_load\_Startmodus:
 > VLAN SOURCE DESTINATION 76 4 217 0 0
+
 SW\_Version:
 > VLAN SOURCE DESTINATION 76 28 0 0 0
 
