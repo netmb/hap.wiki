@@ -91,4 +91,4 @@ Pfad:
 /opt/hap/bin/hap-mqtt-gateway/app.js
 ```
 
-Nach hinzufügen von neuenKomponenten, neue Suche in der Alexa APP nach Skills starten!
+Nach hinzufügen von neuen Komponenten, Suche in der Alexa APP neu starten!
