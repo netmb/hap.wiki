@@ -90,3 +90,5 @@ sudo update-rc.d mqtt defaults
 Pfad:
 /opt/hap/bin/hap-mqtt-gateway/app.js
 ```
+
+Nach hinzufügen von neuenKomponenten, neue Suche in der Alexa APP nach Skills starten!
